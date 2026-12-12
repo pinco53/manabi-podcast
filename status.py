@@ -28,7 +28,7 @@ for l in OLD:
         have = {e['episode'] for e in eps if e['season'] == s}; gap = set(range(1, max(have) + 1)) - have
         if gap: warn.append(f'番号の抜け S{s}：{sorted(gap)}')
     try:
-        url, items = get(f'https://anchor.fm/s/{OLD[l]}/podcast/rss'); moved = 'github.io' in url
+        url, items = get(f'https://anchor.fm/s/{OLD[l]}/podcast/rss?x={int(NOW.timestamp())}'); moved = 'github.io' in url
         print('  引っ越し：' + ('済み（転送が有効）' if moved else 'まだ（今の番組は Spotify 側）'))
         if not moved:
             new = {i.findtext('guid') for i in items} - {e['guid'] for e in eps}
