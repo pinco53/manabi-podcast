@@ -33,13 +33,16 @@ def build(name, now):
         i = add(ch, 'item')
         add(i, 'title', e['title']); add(i, 'description', e['description']); add(i, 'guid', e['guid'], isPermaLink='false')
         add(i, 'pubDate', format_datetime(datetime.fromisoformat(e['published']).astimezone(timezone.utc)))
-        add(i, 'enclosure', url=f"{show['base']}{name}/{e['file']}", length=str(e['bytes']), type='audio/mpeg')
+        add(i, 'enclosure', url=(show.get('audio_base') or f"{show['base']}{name}/") + e['file'], length=str(e['bytes']), type='audio/mpeg')
         add(i, f'{{{IT}}}duration', str(e['seconds'])); add(i, f'{{{IT}}}season', str(e['season'])); add(i, f'{{{IT}}}episode', str(e['episode']))
         add(i, f'{{{IT}}}episodeType', 'full'); add(i, f'{{{IT}}}explicit', 'false')
         if e['guid'] in art:
             pic = art[e['guid']]; add(i, f'{{{IT}}}image', href=f"{show['base']}{name}/{pic}"); keep.add(pic); shutil.copy2(HERE / 'shows' / name / 'art' / pic, out / pic)
-        keep.add(e['file']); src = HERE / 'audio' / name / e['file']
+        src = HERE / 'audio' / name / e['file']
+        if show.get('audio_base') and not src.exists(): continue  # 音声は別の置き場所（自動の公開のときは手元にない）
         assert src.stat().st_size == e['bytes'], f"大きさが違う: {e['file']}"
+        if show.get('audio_base'): continue
+        keep.add(e['file'])
         if not (out / e['file']).exists(): shutil.copy2(src, out / e['file'])
     for f in out.iterdir():
         if f.name not in keep: f.unlink()  # public/ は作り直せる出力なので、古いものは外す

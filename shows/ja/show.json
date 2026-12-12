@@ -1,0 +1,18 @@
+{
+ "title": "ManabiMap（知の重力レンズ）",
+ "author": "Manabi Map",
+ "email": "manabimapharu@gmail.com",
+ "language": "ja",
+ "link": "https://pinco53.github.io/ManabiMap/",
+ "base": "https://pinco53.github.io/manabi-podcast/",
+ "cover": "ja/cover.jpg",
+ "type": "episodic",
+ "categories": [
+  [
+   "Education",
+   "Courses"
+  ]
+ ],
+ "description": "「ManabiMap（知の重力レンズ）」は、歴史を単なる年表や出来事の暗記ではなく、人間がどのように世界を理解し、学び、文明をつくってきたのかを深くたどるポッドキャストです。\n\n言葉、道具、文字、数字、科学、インターネット、そして生成AI。人類はそのたびに、知を外へ広げ、自分たちの可能性を変えてきました。\n\nこの番組では、人類史を過去の物語としてではなく、AI時代を生きる私たちの現在地を知るための「学びの地図」として読み解きます。\n\n聞くことで得られるのは、歴史の知識だけではありません。なぜ人間は学ぶのか。なぜ社会は変化するのか。AIの登場は、人類にとって何を意味するのか。\n\n散歩中や通勤中、家事の合間に、人類の長い旅を一緒にたどってみませんか。過去を知ることは、未来を見ることです。\n\nこの番組の声は、AIで作っています。",
+ "audio_base": "https://pinco53.github.io/manabi-podcast-ja/"
+}

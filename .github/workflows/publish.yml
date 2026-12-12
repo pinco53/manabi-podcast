@@ -1,7 +1,7 @@
-# 毎日 18:07（日本時間）に、公開日が来た回を配信リストに加えて公開する
+# 毎日 7:07 と 18:07（日本時間）に、公開日が来た回を配信リストに加えて公開する
 name: publish
 on:
-  schedule: [{ cron: '7 9 * * *' }]
+  schedule: [{ cron: '7 22 * * *' }, { cron: '7 9 * * *' }]
   workflow_dispatch:
   push: { branches: [main] }
 permissions: { contents: read, pages: write, id-token: write }
@@ -12,7 +12,7 @@ jobs:
     environment: { name: github-pages }
     steps:
       - uses: actions/checkout@v4
-      - run: python3 build_feed.py en --strict
+      - run: for l in en fr ja; do [ -f shows/$l/episodes.json ] || continue; python3 build_feed.py $l --strict || exit 1; done
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
       - uses: actions/deploy-pages@v4

@@ -1,7 +1,10 @@
 # Podcast の自動配信（準備中・未公開）
 Spotify に配信リスト（RSS）を読みに来てもらう方式。Spotify へのログインは、最後の「転送」の設定のときだけ。
-いまは英語版 Manabi (Learning) Map の引っ越し（15本を引き継ぎ、残り5本を 2026-12-22 から火・金 18時）。
-- `import_en.py 2026-12-22`：原稿・MP3・今の番組の控え（`shows/en/old_feed_2026-12-12.xml`）から、音量をそろえた写しと `shows/en/episodes.json` を作る
-- `build_feed.py en`：公開日が来た回だけを `public/` に入れる
+3番組（en・fr・ja）を引っ越す。英語・フランス語は残り5本ずつを 2026-12-22 から火・金 18時、日本語は 2026-12-13 から毎朝7時。
+- `import_show.py en|fr 2026-12-22`：原稿・MP3・今の番組の控え（`shows/<言語>/old_feed_2026-12-12.xml`）から、音量をそろえた写しと `shows/<言語>/episodes.json` を作る
+- `import_ja.py 今の番組の控え.xml 2026-12-13`：日本語版。`--check` を付けると確かめるだけ
+- `build_feed.py en|fr|ja`：公開日が来た回だけを `public/` に入れる
 - **guid と公開日は変えない**（変えると、同じ回が二重に届く）
 - 引っ越し前に、今の番組に新しい回が増えていないか確かめる（増えていたら控えを取り直す）
+- 日本語版の音声だけは `audio/ja/`（中に別の git。置き場所は manabi-podcast-ja）。GitHub Pages は1か所1GBまでのため。配信リストとジャケットは manabi-podcast 側
+- 日本語版に回を足すときは、先に `audio/ja` を公開し、そのあと配信リストを公開する
