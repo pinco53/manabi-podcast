@@ -12,6 +12,7 @@ ET.register_namespace('itunes', IT); ET.register_namespace('atom', ATOM)
 def build(name, now):
     show = json.loads((HERE / f'shows/{name}/show.json').read_text('utf-8'))
     eps = json.loads((HERE / f'shows/{name}/episodes.json').read_text('utf-8'))
+    art_file = HERE / f'shows/{name}/art.json'; art = json.loads(art_file.read_text()) if art_file.exists() else {}  # 1話ごとのジャケット（識別番号 → 画像）
     out = HERE / 'public' / name; out.mkdir(parents=True, exist_ok=True)
     due = [e for e in eps if datetime.fromisoformat(e['published']) <= now]
     rss = ET.Element('rss', version='2.0'); ch = ET.SubElement(rss, 'channel')
@@ -35,6 +36,8 @@ def build(name, now):
         add(i, 'enclosure', url=f"{show['base']}{name}/{e['file']}", length=str(e['bytes']), type='audio/mpeg')
         add(i, f'{{{IT}}}duration', str(e['seconds'])); add(i, f'{{{IT}}}season', str(e['season'])); add(i, f'{{{IT}}}episode', str(e['episode']))
         add(i, f'{{{IT}}}episodeType', 'full'); add(i, f'{{{IT}}}explicit', 'false')
+        if e['guid'] in art:
+            pic = art[e['guid']]; add(i, f'{{{IT}}}image', href=f"{show['base']}{name}/{pic}"); keep.add(pic); shutil.copy2(HERE / 'shows' / name / 'art' / pic, out / pic)
         keep.add(e['file']); src = HERE / 'audio' / name / e['file']
         assert src.stat().st_size == e['bytes'], f"大きさが違う: {e['file']}"
         if not (out / e['file']).exists(): shutil.copy2(src, out / e['file'])
