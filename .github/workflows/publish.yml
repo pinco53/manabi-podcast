@@ -1,0 +1,18 @@
+# 毎日 18:07（日本時間）に、公開日が来た回を配信リストに加えて公開する
+name: publish
+on:
+  schedule: [{ cron: '7 9 * * *' }]
+  workflow_dispatch:
+  push: { branches: [main] }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build_feed.py en --strict
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - uses: actions/deploy-pages@v4

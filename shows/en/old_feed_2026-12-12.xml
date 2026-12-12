@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:psc="http://podlove.org/simple-chapters">
+	<channel>
+		<title><![CDATA[Manabi (Learning) Map]]></title>
+		<description><![CDATA[A curious kid and the grandfather who's always been part of his life chase one big question at a time, through history, science, and the small moments of everyday life. (Grandpa, it turns out, is an echo of the real thing — an AI who carries his memory forward. He'd rather ask a question than answer one.) No lectures, no easy answers: just two people, and one unbothered black cat, thinking out loud together. "Manabi" means "learning" in Japanese — this is the English-language edition of the show.]]></description>
+		<link>https://podcasters.spotify.com/pod/show/yuuhei-ono</link>
+		<generator>Anchor Podcasts</generator>
+		<lastBuildDate>Sat, 12 Dec 2026 06:18:23 GMT</lastBuildDate>
+		<atom:link href="https://anchor.fm/s/116ebc668/podcast/rss" rel="self" type="application/rss+xml"/>
+		<author><![CDATA[YouHey]]></author>
+		<copyright><![CDATA[YouHey]]></copyright>
+		<language><![CDATA[en]]></language>
+		<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+		<itunes:author>YouHey</itunes:author>
+		<itunes:summary>A curious kid and the grandfather who&apos;s always been part of his life chase one big question at a time, through history, science, and the small moments of everyday life. (Grandpa, it turns out, is an echo of the real thing — an AI who carries his memory forward. He&apos;d rather ask a question than answer one.) No lectures, no easy answers: just two people, and one unbothered black cat, thinking out loud together. &quot;Manabi&quot; means &quot;learning&quot; in Japanese — this is the English-language edition of the show.</itunes:summary>
+		<itunes:type>episodic</itunes:type>
+		<itunes:owner>
+			<itunes:name>YouHey</itunes:name>
+			<itunes:email></itunes:email>
+		</itunes:owner>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:category text="Education">
+			<itunes:category text="Courses"/>
+		</itunes:category>
+		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+		<item>
+			<title><![CDATA[Did Winning the Lottery Actually Make People Happy?]]></title>
+			<description><![CDATA[<p>A long-awaited video game feels ordinary within a week. A famous 1978 study compared lottery winners, accident victims, and ordinary people — and found that happiness has a way of drifting back to where it started, no matter which direction life just pushed it. This is the &quot;hedonic treadmill,&quot; and it runs in both directions.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Did-Winning-the-Lottery-Actually-Make-People-Happy-e3r080t</link>
+			<guid isPermaLink="false">38367a1d-40cb-47e7-8a7e-73fc97a70118</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sat, 24 Oct 2026 01:43:37 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/127983069/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-24%2Fde3a2f13-40cb-0536-4900-e5789741d07d.mp3" length="12178106" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A long-awaited video game feels ordinary within a week. A famous 1978 study compared lottery winners, accident victims, and ordinary people — and found that happiness has a way of drifting back to where it started, no matter which direction life just pushed it. This is the &amp;quot;hedonic treadmill,&amp;quot; and it runs in both directions.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:41</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46695178/46695178-1792806196151-9078951b3e20a.jpg"/>
+			<itunes:season>2</itunes:season>
+			<itunes:episode>4</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Someone Had to Start Keeping Watch]]></title>
+			<description><![CDATA[<p>Haru assumed writing was invented for poetry. It wasn&#39;t — the oldest known written records are inventory lists and ration receipts, evolved from clay counting tokens thousands of years older than writing itself. Even the first individually-named person in recorded history wasn&#39;t a poet or a king. He was an accountant.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Someone-Had-to-Start-Keeping-Watch-e3qm3lk</link>
+			<guid isPermaLink="false">e1711530-8738-4b60-95c1-50153901a03b</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 18 Oct 2026 06:34:13 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/127650932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-18%2F97e94504-e22e-ad9f-493a-152135cb7a71.mp3" length="11514353" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;Haru assumed writing was invented for poetry. It wasn&amp;#39;t — the oldest known written records are inventory lists and ration receipts, evolved from clay counting tokens thousands of years older than writing itself. Even the first individually-named person in recorded history wasn&amp;#39;t a poet or a king. He was an accountant.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:11:59</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46695178/46695178-1792305288072-25459cfcf16a5.jpg"/>
+			<itunes:season>2</itunes:season>
+			<itunes:episode>3</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Was the Human Body Built for Moving?]]></title>
+			<description><![CDATA[<p>Haru can&#39;t outrun EinsteinCat over a short distance — so why did humans, one of the slowest runners in the animal kingdom, end up spreading across the whole planet? The answer turns out to be sweat, bare skin, and the strange human trick of outlasting faster animals instead of outrunning them: persistence hunting.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Was-the-Human-Body-Built-for-Moving-e3qanmk</link>
+			<guid isPermaLink="false">3859f0e2-e5ca-4775-bd3b-c7ef6c509cbf</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 11 Oct 2026 05:25:40 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/127278228/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-11%2Fde7b9414-b4ff-9bdf-5453-25b8eb9ea930.mp3" length="11534855" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;Haru can&amp;#39;t outrun EinsteinCat over a short distance — so why did humans, one of the slowest runners in the animal kingdom, end up spreading across the whole planet? The answer turns out to be sweat, bare skin, and the strange human trick of outlasting faster animals instead of outrunning them: persistence hunting.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:00</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46695178/46695178-1791696310808-24ca94c2af821.jpg"/>
+			<itunes:season>2</itunes:season>
+			<itunes:episode>2</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Why Do People Leave the Place They Call Home?]]></title>
+			<description><![CDATA[<p>When Haru learns his best friend is moving away, it gets him wondering why anyone can bear to leave a place they know. Grandpa takes him back nearly two million years, to Dmanisi, Georgia — where early humans with startlingly simple tools had already walked over 4,000 kilometers from Africa. Together they land on a reversal: maybe humans didn&#39;t get smart and then start moving. Maybe moving came first, and that&#39;s what made us smart.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Why-Do-People-Leave-the-Place-They-Call-Home-e3q8ts2</link>
+			<guid isPermaLink="false">aea45d5a-693d-4ac1-b164-56d9f87fa988</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Fri, 09 Oct 2026 23:37:27 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/127219010/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-9%2F3fca7ba2-aa66-e2e3-df21-cd554ecbb60f.mp3" length="10831018" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;When Haru learns his best friend is moving away, it gets him wondering why anyone can bear to leave a place they know. Grandpa takes him back nearly two million years, to Dmanisi, Georgia — where early humans with startlingly simple tools had already walked over 4,000 kilometers from Africa. Together they land on a reversal: maybe humans didn&amp;#39;t get smart and then start moving. Maybe moving came first, and that&amp;#39;s what made us smart.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:11:16</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46695178/46695178-1791696386071-b353b348a7bc.jpg"/>
+			<itunes:season>2</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Where Is Humanity Headed? (Season Finale)]]></title>
+			<description><![CDATA[<p>A news story about colonizing Mars closes out the season by pushing the original question to its farthest edge: from the first steps out of Africa, to oceans, to borders, to a red planet millions of kilometers away — has humanity ever really answered why it moves? Or is moving, itself, simply what it means to be human?</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Where-Is-Humanity-Headed--Season-Finale-e3prhe8</link>
+			<guid isPermaLink="false">bf745d32-4406-474c-91bb-ad0cfbe0ddbc</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 04 Oct 2026 04:55:48 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/126780296/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-4%2F649f1000-7ab5-ba47-654e-c9041e69784c.mp3" length="11821987" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A news story about colonizing Mars closes out the season by pushing the original question to its farthest edge: from the first steps out of Africa, to oceans, to borders, to a red planet millions of kilometers away — has humanity ever really answered why it moves? Or is moving, itself, simply what it means to be human?&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:18</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>11</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Movement and Myself]]></title>
+			<description><![CDATA[<p>A quiet, reflective episode where Haru and Grandpa retrace the whole journey so far — from Dmanisi to Darwin — and land on the one thread running through all of it: you only notice what&#39;s &quot;normal&quot; once you have something to compare it to.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Movement-and-Myself-e3pnm1f</link>
+			<guid isPermaLink="false">c26e77f9-b648-42a4-93b5-69958c877dd8</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Thu, 01 Oct 2026 21:58:01 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/126653935/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2Fe743be6f-adb7-0728-3e68-2f4ddd99d674.mp3" length="11329587" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A quiet, reflective episode where Haru and Grandpa retrace the whole journey so far — from Dmanisi to Darwin — and land on the one thread running through all of it: you only notice what&amp;#39;s &amp;quot;normal&amp;quot; once you have something to compare it to.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:11:48</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>10</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Can People Move, Even Without Moving at All?]]></title>
+			<description><![CDATA[<p>A single book changes how Haru sees his own world, without him ever leaving his room. This episode maps out three kinds of movement — physical, social, and cognitive — and asks whether scrolling through more content actually moves your perspective, or just surrounds you with people who already agree with you.</p><p><br></p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Can-People-Move--Even-Without-Moving-at-All-e3pfin1</link>
+			<guid isPermaLink="false">871ba8f3-32dc-4131-8cfb-af05ff7805d9</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 27 Sep 2026 21:57:01 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/126388385/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-27%2F492011cd-6c6a-21d9-68be-06406de0b5c2.mp3" length="11630984" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A single book changes how Haru sees his own world, without him ever leaving his room. This episode maps out three kinds of movement — physical, social, and cognitive — and asks whether scrolling through more content actually moves your perspective, or just surrounds you with people who already agree with you.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:06</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>9</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Why Does Moving Reveal Your Own Assumptions?]]></title>
+			<description><![CDATA[<p>A trip abroad teaches Haru that taking off your shoes indoors is distinctly Japanese — a habit he&#39;d never once thought about at home. That leads to Charles Darwin, whose five-year voyage on the Beagle is often mythologized as a single flash of insight, when it actually took 22 more years of doubt, evidence, and self-scrutiny before he published anything at all.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Why-Does-Moving-Reveal-Your-Own-Assumptions-e3pat4c</link>
+			<guid isPermaLink="false">c60077c5-9f10-4cd3-8ac3-515b39435f38</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Thu, 24 Sep 2026 10:16:29 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/126235212/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2F1af838b8-145e-c7c2-afa4-332f3ce2c251.mp3" length="11892626" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A trip abroad teaches Haru that taking off your shoes indoors is distinctly Japanese — a habit he&amp;#39;d never once thought about at home. That leads to Charles Darwin, whose five-year voyage on the Beagle is often mythologized as a single flash of insight, when it actually took 22 more years of doubt, evidence, and self-scrutiny before he published anything at all.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:23</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>8</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Who Can Move, and Who Can't]]></title>
+			<description><![CDATA[<p>Sailing through airport security while the family next to them gets grilled with questions, Haru starts to wonder whether &quot;the age of free global movement&quot; is really as universal as it looks. It turns out only about 3% of people in the world live outside the country they were born in — and mobility itself may be a kind of privilege most people never notice they have.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Who-Can-Move--and-Who-Cant-e3p4aue</link>
+			<guid isPermaLink="false">bee8ad66-6005-495a-9746-ed436cb53bcf</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 20 Sep 2026 07:56:58 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/126019982/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-20%2F462c39d3-0951-0265-7cbe-cb8e0f97cbac.mp3" length="12620677" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;Sailing through airport security while the family next to them gets grilled with questions, Haru starts to wonder whether &amp;quot;the age of free global movement&amp;quot; is really as universal as it looks. It turns out only about 3% of people in the world live outside the country they were born in — and mobility itself may be a kind of privilege most people never notice they have.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:13:08</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>7</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Is Moving Freedom, or Is It Violence?]]></title>
+			<description><![CDATA[<p>An evacuation order during a typhoon leaves Haru thinking about a much heavier kind of &quot;moving.&quot; This episode follows the explorer-turned-humanitarian Fridtjof Nansen and the invention of the Nansen passport — a single piece of paper that decided, for hundreds of thousands of stateless people, whether they were free to move at all.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Is-Moving-Freedom--or-Is-It-Violence-e3p1k6g</link>
+			<guid isPermaLink="false">cff0bdf4-58e5-4bed-8348-97092daf4767</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Fri, 18 Sep 2026 11:34:47 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/125931152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-18%2Fecc1997b-3587-4cb0-a73e-4a3c6aefc1f3.mp3" length="11507672" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;An evacuation order during a typhoon leaves Haru thinking about a much heavier kind of &amp;quot;moving.&amp;quot; This episode follows the explorer-turned-humanitarian Fridtjof Nansen and the invention of the Nansen passport — a single piece of paper that decided, for hundreds of thousands of stateless people, whether they were free to move at all.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:11:59</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>6</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[ Why Do People Need a Home to Come From?]]></title>
+			<description><![CDATA[<p>A week away at outdoor school leaves Haru unexpectedly homesick for the smell of his own house. Following the 14th-century traveler Ibn Battuta across thirty years and half the known world, Haru and Grandpa land on a strange idea: maybe &quot;home&quot; isn&#39;t a place that&#39;s always there — maybe it&#39;s only born the moment you leave it.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Why-Do-People-Need-a-Home-to-Come-From-e3orqev</link>
+			<guid isPermaLink="false">18e12f40-a7bc-47a3-946e-0799b49c4d97</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Mon, 14 Sep 2026 22:18:34 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/125740959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-14%2Fddc59531-533f-7059-73c7-9ea4cd814161.mp3" length="11599627" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A week away at outdoor school leaves Haru unexpectedly homesick for the smell of his own house. Following the 14th-century traveler Ibn Battuta across thirty years and half the known world, Haru and Grandpa land on a strange idea: maybe &amp;quot;home&amp;quot; isn&amp;#39;t a place that&amp;#39;s always there — maybe it&amp;#39;s only born the moment you leave it.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:04</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>5</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Why Did People Row Out Onto a Sea With No Map At All?]]></title>
+			<description><![CDATA[<p>When the car&#39;s navigation breaks and the family nearly gets lost, Haru wonders how anyone ever found their way without one. The answer: Pacific wayfinders who read stars, waves, and swells well enough to cross open ocean with no map, no compass, and no paper at all — a technology carried entirely in memory and song.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Why-Did-People-Row-Out-Onto-a-Sea-With-No-Map-At-All-e3op517</link>
+			<guid isPermaLink="false">6dea69b5-b28b-4f08-9f09-6029642c611b</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 13 Sep 2026 01:42:43 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/125653479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-13%2Fb592fc6b-a2a7-53fe-59b8-4b9441d95870.mp3" length="12407988" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;When the car&amp;#39;s navigation breaks and the family nearly gets lost, Haru wonders how anyone ever found their way without one. The answer: Pacific wayfinders who read stars, waves, and swells well enough to cross open ocean with no map, no compass, and no paper at all — a technology carried entirely in memory and song.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:55</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>4</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Once You've Moved, You Can't Stay the Same Kind of Human**]]></title>
+			<description><![CDATA[<p>A class reshuffle at school gets Haru talking differently within days. Grandpa follows that thread all the way back to Neanderthals and Denisovans — the other kinds of human our ancestors met, mixed with, and quietly carry inside us still.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Once-Youve-Moved--You-Cant-Stay-the-Same-Kind-of-Human-e3ol4g2</link>
+			<guid isPermaLink="false">93321d36-9cd1-46af-9407-389d13a70d7d</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Thu, 10 Sep 2026 11:16:18 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/125521858/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-10%2Fb012a685-3bce-2135-0397-a6cc7b20dc40.mp3" length="11182538" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A class reshuffle at school gets Haru talking differently within days. Grandpa follows that thread all the way back to Neanderthals and Denisovans — the other kinds of human our ancestors met, mixed with, and quietly carry inside us still.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:11:38</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>3</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Was the Human Body Built for Moving?]]></title>
+			<description><![CDATA[<p>Haru can&#39;t outrun EinsteinCat over a short distance — so why did humans, one of the slowest runners in the animal kingdom, end up spreading across the whole planet? The answer turns out to be sweat, bare skin, and the strange human trick of outlasting faster animals instead of outrunning them: persistence hunting.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Was-the-Human-Body-Built-for-Moving-e3oi8i2</link>
+			<guid isPermaLink="false">300abd5d-18e9-4dc5-9b85-f3339e9b9cab</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Tue, 08 Sep 2026 22:18:10 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/125427714/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-8%2F5ee32164-2c20-2ff4-d5f8-c0c8334e5ee7.mp3" length="12440973" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;Haru can&amp;#39;t outrun EinsteinCat over a short distance — so why did humans, one of the slowest runners in the animal kingdom, end up spreading across the whole planet? The answer turns out to be sweat, bare skin, and the strange human trick of outlasting faster animals instead of outrunning them: persistence hunting.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:12:57</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46695178/46695178-1788664250518-480c1a7d2fc5.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>2</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Why Do People Leave the Place They Call Home?]]></title>
+			<description><![CDATA[<p>When Haru learns his best friend is moving away, it gets him wondering why anyone can bear to leave a place they know. Grandpa takes him back nearly two million years, to Dmanisi, Georgia — where early humans with startlingly simple tools had already walked over 4,000 kilometers from Africa. Together they land on a reversal: maybe humans didn&#39;t get smart and then start moving. Maybe moving came first, and that&#39;s what made us smart.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/yuuhei-ono/episodes/Why-Do-People-Leave-the-Place-They-Call-Home-e3od8d3</link>
+			<guid isPermaLink="false">3b04b6a0-8bec-4069-a0ba-9bd348fbd58f</guid>
+			<dc:creator><![CDATA[YouHey]]></dc:creator>
+			<pubDate>Sun, 06 Sep 2026 03:13:37 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/116ebc668/podcast/play/125263715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-6%2Fc98bcb74-cf6f-cb26-9092-1b24a36f5c42.mp3" length="13454580" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;When Haru learns his best friend is moving away, it gets him wondering why anyone can bear to leave a place they know. Grandpa takes him back nearly two million years, to Dmanisi, Georgia — where early humans with startlingly simple tools had already walked over 4,000 kilometers from Africa. Together they land on a reversal: maybe humans didn&amp;#39;t get smart and then start moving. Maybe moving came first, and that&amp;#39;s what made us smart.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:14:00</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46695178/46695178-1788905917003-a9a4c88706d4.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+	</channel>
+</rss>
