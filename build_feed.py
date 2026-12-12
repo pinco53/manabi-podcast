@@ -23,8 +23,8 @@ def build(name, now):
     add(ch, f'{{{IT}}}author', show['author']); add(ch, f'{{{IT}}}explicit', 'false'); add(ch, f'{{{IT}}}type', show.get('type', 'episodic'))
     add(ch, f'{{{IT}}}image', href=show['base'] + show['cover'])
     for c, sub in show['categories']:
-        x = add(ch, f'{{{IT}}}category', text=c)
-        if sub: add(x, f'{{{IT}}}category', text=sub)
+        x = add(ch, f'{{{IT}}}category'); x.set('text', c)
+        if sub: add(x, f'{{{IT}}}category').set('text', sub)
     if show['email']:
         o = add(ch, f'{{{IT}}}owner'); add(o, f'{{{IT}}}name', show['author']); add(o, f'{{{IT}}}email', show['email'])
     keep = {'feed.xml', Path(show['cover']).name}
