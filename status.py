@@ -1,5 +1,5 @@
 """3番組の今の様子を点検する（見るだけ）：python3 status.py"""
-import json, re, urllib.request
+import json, os, re, ssl, urllib.request
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -8,8 +8,11 @@ HERE, NOW = Path(__file__).parent, datetime.now(timezone.utc)
 OLD = {'ja': '1123d3278', 'en': '116ebc668', 'fr': '116edeccc'}
 NAME = {'ja': '日本語版', 'en': '英語版', 'fr': 'フランス語版'}
 
+# Mac の Python は証明書の束を持たないことがあるので、Mac 標準の束（/etc/ssl/cert.pem）を使う
+CA = ssl.create_default_context(cafile='/etc/ssl/cert.pem') if os.path.exists('/etc/ssl/cert.pem') else ssl.create_default_context()
+
 def get(url):
-    r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Cache-Control': 'no-cache'}), timeout=40)
+    r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Cache-Control': 'no-cache'}), timeout=40, context=CA)
     return r.geturl(), ET.fromstring(r.read()).findall('.//item')
 
 for l in OLD:
